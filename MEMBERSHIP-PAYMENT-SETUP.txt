@@ -1,0 +1,14 @@
+NAVODAYA MEMBERSHIP SUBSCRIPTION – PAYMENT SETUP
+
+The membership page is subscription.html. It collects member details, reveals Pay Now after valid form submission, and offers WhatsApp submission.
+
+UPI setup:
+1. Open subscription.html.
+2. Find: const payeeUpiId='';
+3. Replace the empty string with the foundation's verified UPI ID (VPA), e.g. the actual UPI ID supplied by the foundation.
+4. Upload the updated site.
+
+Important:
+- The Pay Now button opens a UPI payment intent only after a valid UPI ID is configured.
+- This static frontend cannot verify whether a payment succeeded. Do not mark memberships as paid based only on the redirect or user screenshot.
+- For automated payment confirmation, receipts, refunds and secure order records, integrate a payment gateway such as Razorpay using a server/backend. Keep secret API keys on the server only; never place secret keys in HTML or JavaScript.
